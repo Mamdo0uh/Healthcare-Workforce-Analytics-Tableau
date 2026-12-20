@@ -17,7 +17,7 @@
 
 ## 1. Project Overview
 
-This repository features an interactive, executive-ready **Healthcare Workforce Analytics Dashboard** built in **Tableau** using **Current Employment Statistics (CES)** covering **432 monthly observations from January 1990 to December 2025**. The solution transforms raw, multi-sector employment records into clear strategic insights—tracking 36-year workforce growth, Year-over-Year (YoY) dynamics, and the structural shock and recovery triggered by COVID-19 across six healthcare sectors.
+This repository features an interactive **Healthcare Workforce Analytics Dashboard** built in **Tableau** using **Current Employment Statistics (CES)** covering **432 monthly observations from January 1990 to December 2025**. The solution transforms raw, multi-sector employment records into clear strategic insights—tracking 36-year workforce growth, Year-over-Year (YoY) dynamics, and the structural shock and recovery triggered by COVID-19 across six healthcare sectors.
 
 <p align="center">
   <img src="Screenshots/Overview.png" width="100%" />
